@@ -20,3 +20,5 @@ If anyone wants to run the notebook themselves:
 
 ## Option 2
 1. Open the Binder link to run the notebook online without needing to install JupyterLab/Jupyter Notebook:
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Fluxstorms/CineClub-Wrapped-2026/HEAD)
