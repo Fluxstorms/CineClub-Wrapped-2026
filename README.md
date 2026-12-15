@@ -3,7 +3,9 @@ This Jupyter Notebook analyzes the movies from CineClub Wrapped 2026. The code i
 
 
 # Files
-1. requirements.txt
+1. Cineclub.csv: Contains the movies, genres & runtimes (taken from https://www.themoviedb.org)
+2. requirements.txt: Contains the Python package requirements for the notebook
+3. Cineclub.ipynb: Contains the notebook
 
 
 # Instructions
