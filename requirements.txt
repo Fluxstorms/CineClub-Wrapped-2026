@@ -1,4 +1,4 @@
-pandas >= 2.3.3
-networkx >= 3.5
-matplotlib >= 3.10.6
-watermark >= 2.6.0
+pandas 
+networkx 
+matplotlib 
+watermark
