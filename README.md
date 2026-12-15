@@ -13,7 +13,7 @@ If anyone wants to run the notebook themselves:
 
 
 ## Option 1
-1. Download the
+1. Download the csv & notebook & place them in the same folder
 2. Open the notebook in JupyterLab/Jupyter Notebook
 3. Run the notebook
 
