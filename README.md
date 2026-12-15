@@ -1,5 +1,5 @@
 # Overview
-This Jupyter Notebook analyzes the movies from CineClub Wrapped 2026. The code is written in Python.
+This Jupyter Notebook analyzes the movies from my CineClub Wrapped 2026. The code is written in Python.
 
 
 # Files
